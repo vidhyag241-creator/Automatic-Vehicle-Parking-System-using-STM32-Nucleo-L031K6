@@ -316,6 +316,7 @@ The onboard LED connected to **PB3** turns **ON** when the parking area is full.
 ---
 <img width="1100" height="507" alt="image" src="https://github.com/user-attachments/assets/4c789799-9914-4434-9ed6-c942c8e34fd4" />
 
+<img width="1192" height="570" alt="image" src="https://github.com/user-attachments/assets/25c25462-e44f-4b6e-935e-ae2199fbb782" />
 
 ## Working
 
