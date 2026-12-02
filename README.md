@@ -314,6 +314,8 @@ Entry Gate: CLOSED
 The onboard LED connected to **PB3** turns **ON** when the parking area is full.
 
 ---
+<img width="1100" height="507" alt="image" src="https://github.com/user-attachments/assets/4c789799-9914-4434-9ed6-c942c8e34fd4" />
+
 
 ## Working
 
